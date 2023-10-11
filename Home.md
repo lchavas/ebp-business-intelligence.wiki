@@ -4,4 +4,4 @@ These are **not meant to be used as-is** but to give you a stepping stone for ex
 
 Reading these scripts will give you the inner joins necessary to summarize the EBP database into cool dashboards or load it efficiently into your data warehouse using an ELT with DBF or a python ETL for instance.
 
-If you want more advanced scripts, or some scripts exploring data from different tables, reach out to me!
+If you want more advanced scripts, or some scripts exploring data from different tables, **reach out to me**!
